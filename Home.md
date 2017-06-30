@@ -13,6 +13,11 @@ Installing as a background daemon that starts when the system starts.
 ```
 The script will ask you a few questions and will setup everything you need to run Redis properly as a background daemon that will start again on system reboots.
 
+You'll be able to stop and start Redis using the script named /etc/init.d/redis_<portnumber>, for instance /etc/init.d/redis_6379.
+
+### PM2
+On Mac OS X, I actually have `pm2` manage Redis.
+
 
 
 ## References
