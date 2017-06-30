@@ -21,5 +21,9 @@ On Mac OS X, I actually have `pm2` manage Redis.
 
 
 ## References
+### Redis
 * https://github.com/antirez/redis
 * https://redis.io/documentation
+
+### Node and Redis
+* https://www.sitepoint.com/using-redis-node-js/
