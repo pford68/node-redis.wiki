@@ -5,6 +5,16 @@
 * Run `make test`
 * Run `make install` to install into `/usr/local/bin`
 
+### Linux
+Installing as a background daemon that starts when the system starts.
+```bash
+% cd utils
+% ./install_server.sh
+```
+The script will ask you a few questions and will setup everything you need to run Redis properly as a background daemon that will start again on system reboots.
+
+
+
 ## References
 * https://github.com/antirez/redis
 * https://redis.io/documentation
