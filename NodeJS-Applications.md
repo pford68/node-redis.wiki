@@ -1,3 +1,5 @@
+If you are using Node.js, you can use the node_redis module to interact with Redis. 
+
 ## NPM Module
 Install `node_redis` with NPM.
 
@@ -24,17 +26,31 @@ Adding a callback:
 client.on('connect', function() {
     console.log('connected');
 });
-``````javascript
-
-``````javascript
-
-``````javascript
-
-``````javascript
-
-``````javascript
+```
+## Storing Key/Value Pairs
+```javascript
 
 ```
 
-### References
+## Storing Hashes
+```javascript
+
+```
+
+## Storing Lists
+```javascript
+
+```
+
+
+```javascript
+
+```
+
+## Storing Sets
+```javascript
+
+```
+
+## References
 * https://www.sitepoint.com/using-redis-node-js/
