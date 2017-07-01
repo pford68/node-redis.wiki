@@ -27,27 +27,8 @@ client.on('connect', function() {
     console.log('connected');
 });
 ```
-## Storing Key/Value Pairs
-```javascript
 
-```
-
-## Storing Hashes
-```javascript
-
-```
-
-## Storing Lists
-```javascript
-
-```
-
-
-```javascript
-
-```
-
-## Storing Sets
+## Example
 ```javascript
 
 ```
