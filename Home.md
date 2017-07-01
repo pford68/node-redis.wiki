@@ -18,6 +18,9 @@ You'll be able to stop and start Redis using the script named /etc/init.d/redis_
 ### PM2
 On Mac OS X, I actually have `pm2` manage Redis.
 
+## NodeJS Applications
+Install `node_redis` with npm.
+For more information, see [NodeJS Applications](NodeJS-Applications).
 
 
 ## References
