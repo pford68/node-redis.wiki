@@ -15,15 +15,16 @@ The script will ask you a few questions and will setup everything you need to ru
 
 You'll be able to stop and start Redis using the script named /etc/init.d/redis_<portnumber>, for instance /etc/init.d/redis_6379.
 
-### PM2
-On Mac OS X, I actually have `pm2` manage Redis.
 
-## NodeJS Applications
-Install `node_redis` with npm.
-For more information, see [NodeJS Applications](NodeJS-Applications).
+## Using Redis
+* Start the Redis Server: type `redis-server`
+* For the Redis shell, type `redis-cli`.
+
+
+### PM2
+On Mac OS X, I actually have `pm2` manage Redis.  Thus, the Redis server is always on.
 
 
 ## References
-### Redis
 * https://github.com/antirez/redis
 * https://redis.io/documentation
