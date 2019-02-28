@@ -1,6 +1,12 @@
 Redis is a fast and efficient in-memory key-value store. It is also known as a data structure server, as the keys can contain strings, lists, sets, hashes and other data structures. 
 
 ## Installing Redis
+### Homebrew
+```bash
+brew install redis
+```
+
+### Manual
 * Download redis and unpack it.
 * cd into $REDIS_INSTALL_HOME
 * Run `make`
